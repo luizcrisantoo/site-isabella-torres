@@ -1,0 +1,9 @@
+/* Paleta da Dra. Isabella: verde-água das artes do Instagram */
+:root {
+  --brand: #2a8a84; --brand-strong: #1f6b66; --brand-deep: #17504c; --gold: #bfe8e2; --accent: #5fb8b0; --wine: #123f3c; --wine-deep: #0c2c2a;
+  --bg-1: #f8fbfb; --bg-2: #eef6f5; --bg-3: #dcecea; --bg-4: #1f6b66; --bg-5: #1b5d59; --bg-6: #17504c; --bg-7: #103b38;
+  --text: #1c2b2a; --text-muted: #4a5c5b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d8ecea; --line: #dfecea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
